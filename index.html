@@ -3,194 +3,384 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <title>Ballroom Industries — Cloud Architecture &amp; Platform Engineering</title>
+    <meta name="color-scheme" content="dark" />
+    <title>Ballroom Industries — Cloud &amp; Platform Engineering</title>
     <meta
       name="description"
-      content="Ballroom Industries builds declarative, policy-fenced cloud foundations and pragmatic platform engineering. Choreography for what repeats; improvisation when the room shifts."
+      content="Production-ready cloud & platform engineering without the full-time overhead. Judgment, security review, and production accountability—for someone who knows what breaks at 2 AM."
     />
     <link rel="canonical" href="https://ballroomindustries.ca/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#top">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <svg
-            class="brand-mark"
-            width="22"
-            height="22"
-            viewBox="0 0 32 32"
-            fill="none"
-            aria-hidden="true"
-          >
-            <rect x="4" y="4" width="24" height="24" rx="3" stroke="currentColor" stroke-width="2" />
-            <path d="M10 16H22M16 10V22" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
-            <circle cx="16" cy="16" r="2.5" fill="var(--accent)" />
-          </svg>
-          <span>Ballroom Industries</span>
-        </a>
+    <div class="page-shell">
+      <!-- 1. Header -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="brand-mark">
+              <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="1.25" />
+              <line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="1" />
+              <line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1" />
+              <rect x="7" y="7" width="10" height="10" stroke="currentColor" stroke-width="1" />
+            </svg>
+            <span class="brand-text">Ballroom Industries</span>
+          </a>
 
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#pillars">Pillars</a>
-          <a href="#stance">Stance</a>
-          <a href="https://github.com/Ballroom-Industries">GitHub</a>
-          <a class="nav-cta" href="mailto:hello@ballroomindustries.ca">hello@ballroomindustries.ca</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main">
-      <section id="top" class="hero">
-        <div class="container">
-          <span class="eyebrow">Proof of Engine · ballroomindustries.ca</span>
-          <h1>Choreography for what repeats. Improvisation when the room shifts.</h1>
-          <p class="lead">
-            Most early-stage cloud pain is not a talent problem—it is a lifecycle mismatch.
-            Ballroom Industries fixes the exact layer where leverage is leaking: a declarative,
-            policy-fenced control plane for your cloud and delivery stack—without adding permanent
-            headcount before the business justifies it.
-          </p>
-          <p>
-            Everyone knows AI is part of the room. We do not hide the orchestration behind smoke
-            and mirrors; we show the discipline that makes it safe to rely on.
-          </p>
-
-          <div class="hero-actions">
+          <nav aria-label="Primary" class="site-nav">
+            <a href="#engagements">Engagements</a>
+            <a href="#why-ballroom">Why Ballroom</a>
+            <a href="#how-it-works">How It Works</a>
             <a
-              class="btn btn-primary"
-              href="mailto:hello@ballroomindustries.ca?subject=Ballroom%20Industries%20%E2%80%94%20Conversation"
+              href="https://calendly.com/joshua-agboola-ballroomindustries/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
             >
-              Start a Conversation
+              Let's talk
             </a>
-            <a class="btn btn-secondary" href="https://github.com/Ballroom-Industries">
-              GitHub Organization
-            </a>
-          </div>
-
-          <ul class="telemetry-strip" aria-label="Site engineering proof">
-            <li>
-              <span class="telemetry-label">Runtime Footprint</span>
-              <span class="telemetry-value">0 JS · 0 Trackers</span>
-            </li>
-            <li>
-              <span class="telemetry-label">Delivery Pipeline</span>
-              <span class="telemetry-value">GitHub Actions → Pages</span>
-            </li>
-            <li>
-              <span class="telemetry-label">Practice Cadence</span>
-              <span class="telemetry-value">Audit · Build · Sustain</span>
-            </li>
-            <li>
-              <span class="telemetry-label">Direct Line</span>
-              <span class="telemetry-value">hello@ballroomindustries.ca</span>
-            </li>
-          </ul>
+          </nav>
         </div>
-      </section>
+      </header>
 
-      <section id="pillars" aria-labelledby="pillars-heading">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">01 · Practice</span>
-            <h2 id="pillars-heading">Three Pillars: Diagnose, Build, Sustain</h2>
-            <p>
-              Structured around how real organizations mature—earning trust with working presence
-              and evidence before selling complexity.
-            </p>
-          </div>
+      <main id="top" class="main-content">
+        <!-- 2. Split Hero -->
+        <section class="section section-surface">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <span class="mono-xs text-primary">
+                Choreography for what repeats · Improvisation when the room shifts
+              </span>
 
-          <div class="pillars-grid">
-            <article class="card">
-              <span class="card-index">01 / Audit · 1–2 Weeks</span>
-              <h3>Cloud Cost &amp; Architecture Audits</h3>
-              <p>
-                Capture an honest, evidence-backed snapshot of current cloud spend, topology, and
-                governance—then turn findings into a prioritized chart for a new course.
+              <h1 class="display-lg">
+                Production-ready cloud &amp; platform engineering—without the full-time overhead.
+              </h1>
+
+              <p class="body-lg">
+                We help Seed to Series B engineering teams and research labs cut cloud waste,
+                replace fragile ClickOps with a declarative, policy-fenced control plane, and ship
+                faster with automated CI/CD. Clients pay for
+                <strong>judgment, security review, and production accountability</strong>—someone
+                who knows what breaks at 2&nbsp;AM.
               </p>
-              <dl class="card-meta">
-                <dt>Who</dt>
-                <dd>Seed &amp; Series A ventures, CTOs, VPs of Engineering (any cloud)</dd>
-                <dt>Outcome</dt>
-                <dd>Immediate waste eliminated, blast radius mapped, 30/60/90-day roadmap</dd>
-              </dl>
-            </article>
 
-            <article class="card">
-              <span class="card-index">02 / Build · Foundations</span>
-              <h3>Infrastructure as Code &amp; Control Plane</h3>
-              <p>
-                Build a declarative, policy-fenced control plane that product teams can ship on
-                with confidence—without heroics or vendor lock-in.
+              <p class="punchline">
+                Fixed scope. Senior execution. Zero agency fluff.
               </p>
-              <dl class="card-meta">
-                <dt>Who</dt>
-                <dd>Engineering teams pivoting or establishing platform baselines</dd>
-                <dt>Work</dt>
-                <dd>Declarative IaC across compute, networking, data, and identity; CI/CD, ephemeral and persistent environments, and secret hygiene</dd>
-              </dl>
-            </article>
 
-            <article class="card">
-              <span class="card-index">03 / Sustain · Retainer</span>
-              <h3>Fractional Platform Engineering</h3>
-              <p>
-                Keep the seams healthy, resilient, and quiet so domain experts can stay focused on
-                the product or research only they can do.
-              </p>
-              <dl class="card-meta">
-                <dt>Who</dt>
-                <dd>Post-audit teams, early ventures, and domain-heavy research labs</dd>
-                <dt>Work</dt>
-                <dd>Drift correction, incident-to-guardrail loops, steady platform upkeep</dd>
-              </dl>
-            </article>
+              <div class="hero-actions">
+                <a
+                  href="https://calendly.com/joshua-agboola-ballroomindustries/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  Let's talk
+                </a>
+
+                <a href="#engagements" class="link-quiet">
+                  See how we work together <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+            </div>
+
+            <aside class="cadence-card" aria-label="Engagement cadence">
+              <header class="cadence-head">
+                <div>
+                  <span class="mono-xs text-primary">Engagement Cadence</span>
+                  <h2 class="headline-sm">01 → 03</h2>
+                </div>
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-primary">
+                  <rect x="2" y="2" width="24" height="24" stroke="currentColor" stroke-width="1" />
+                  <line x1="2" y1="10" x2="26" y2="10" stroke="currentColor" stroke-width="1" />
+                  <line x1="2" y1="18" x2="26" y2="18" stroke="currentColor" stroke-width="1" />
+                </svg>
+              </header>
+
+              <div class="cadence-steps">
+                <div class="cadence-step">
+                  <h3 class="mono-sm text-primary">01 · Audit (1–2 Weeks · Fixed Scope)</h3>
+                  <p class="body-sm">
+                    Read-only deep dive into spend, IAM, and 2&nbsp;AM failure modes.
+                  </p>
+                </div>
+
+                <div class="cadence-step">
+                  <h3 class="mono-sm text-primary">02 · Foundation Sprint (2–3 Weeks · Fixed Scope)</h3>
+                  <p class="body-sm">
+                    Declarative control plane across compute, network, data, and identity.
+                  </p>
+                </div>
+
+                <div class="cadence-step">
+                  <h3 class="mono-sm text-primary">03 · Fractional Platform (Month-to-Month)</h3>
+                  <p class="body-sm">
+                    Senior platform stewardship and cost/security guardrails on tap.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="cadence-foot">
+                <span class="mono-xs text-outline">Principal-led · AWS / Azure / GCP · Zero lock-in</span>
+              </footer>
+            </aside>
+          </div>
+        </section>
+
+        <!-- 3. How We Can Work Together (Horizontal Architectural Rows) -->
+        <section id="engagements" class="section section-lowest" aria-labelledby="engagements-heading">
+          <div class="container">
+            <div class="section-head">
+              <span class="mono-xs text-primary">Engagements</span>
+              <h2 id="engagements-heading" class="headline-lg">How We Can Work Together</h2>
+            </div>
+
+            <div class="pillar-rows">
+              <!-- Row 1 -->
+              <article class="pillar-row pillar-row-featured">
+                <div class="pillar-meta">
+                  <span class="badge-status">Best Starting Point</span>
+                  <span class="mono-sm text-primary">01 / Audit</span>
+                  <span class="mono-xs text-outline">1–2 Weeks · Fixed Scope</span>
+                </div>
+
+                <div class="pillar-body">
+                  <h3 class="headline-md">Cloud Cost &amp; Architecture Audit</h3>
+                  <div class="pillar-details">
+                    <p class="body-sm">
+                      <strong>Best for:</strong> Teams seeing cloud bills climb faster than revenue,
+                      or preparing for a major traffic spike or due diligence.
+                    </p>
+                    <p class="body-sm">
+                      <strong>What you get:</strong> A read-only deep dive into your AWS/GCP/Azure
+                      spend, compute/network/data sizing, IAM posture, and single points of failure.
+                    </p>
+                    <p class="body-sm">
+                      <strong>Deliverables:</strong> Prioritized cost-savings punch list, security
+                      &amp; 2&nbsp;AM reliability risk report, and a 60-minute walkthrough with your
+                      engineering leads.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pillar-action">
+                  <a
+                    href="mailto:hello@ballroomindustries.ca?subject=Request%20an%20Audit%20%E2%80%94%20Ballroom%20Industries"
+                    class="btn btn-primary"
+                  >
+                    Request an Audit <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Row 2 -->
+              <article class="pillar-row">
+                <div class="pillar-meta">
+                  <span class="mono-sm text-primary">02 / Build</span>
+                  <span class="mono-xs text-outline">2–3 Weeks · Fixed Scope</span>
+                </div>
+
+                <div class="pillar-body">
+                  <h3 class="headline-md">IaC &amp; Control Plane Foundation Sprint</h3>
+                  <div class="pillar-details">
+                    <p class="body-sm">
+                      <strong>Best for:</strong> Fast-moving dev teams stuck in manual console
+                      changes ("ClickOps") or slow, brittle deployments.
+                    </p>
+                    <p class="body-sm">
+                      <strong>What you get:</strong> Declarative, policy-fenced control plane across
+                      compute, networking, data, and identity—with automated CI/CD, ephemeral and
+                      persistent environments, and secret hygiene.
+                    </p>
+                    <p class="body-sm">
+                      <strong>Deliverables:</strong> Clean, modular repository code your team
+                      actually understands, plus handoff docs and runbooks.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pillar-action">
+                  <a
+                    href="mailto:hello@ballroomindustries.ca?subject=Scope%20a%20Foundation%20Sprint%20%E2%80%94%20Ballroom%20Industries"
+                    class="btn btn-secondary"
+                  >
+                    Scope a Sprint <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Row 3 -->
+              <article class="pillar-row">
+                <div class="pillar-meta">
+                  <span class="mono-sm text-primary">03 / Sustain</span>
+                  <span class="mono-xs text-outline">Month-to-Month · Fractional</span>
+                </div>
+
+                <div class="pillar-body">
+                  <h3 class="headline-md">Fractional Platform Engineering</h3>
+                  <div class="pillar-details">
+                    <p class="body-sm">
+                      <strong>Best for:</strong> Post-sprint teams, early ventures, and research
+                      labs that want senior platform stewardship without full-time overhead.
+                    </p>
+                    <p class="body-sm">
+                      <strong>What you get:</strong> Ongoing architecture reviews, PR checks on
+                      infrastructure changes, cost guardrails, drift correction, and async support
+                      for your team.
+                    </p>
+                    <p class="body-sm">
+                      <strong>Deliverables:</strong> Monthly infrastructure health check,
+                      incident-to-guardrail updates, and priority principal troubleshooting.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pillar-action">
+                  <a
+                    href="mailto:hello@ballroomindustries.ca?subject=Discuss%20Fractional%20Support%20%E2%80%94%20Ballroom%20Industries"
+                    class="btn btn-secondary"
+                  >
+                    Discuss Fractional Support <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Why Ballroom Industries (2x2 Architectural Grid) -->
+        <section id="why-ballroom" class="section section-surface" aria-labelledby="why-heading">
+          <div class="container">
+            <div class="section-head">
+              <span class="mono-xs text-primary">The Standard</span>
+              <h2 id="why-heading" class="headline-lg">Why Ballroom Industries</h2>
+            </div>
+
+            <div class="principles-grid">
+              <article class="principle-card">
+                <h3 class="mono-sm text-primary">01 · Senior-only execution &amp; 2&nbsp;AM accountability</h3>
+                <p class="body-md">
+                  Direct principal execution—not a junior contractor passed down from a sales team.
+                  Built for blast radius, rollback paths, and what breaks under real load.
+                </p>
+              </article>
+
+              <article class="principle-card">
+                <h3 class="mono-sm text-primary">02 · Visibility on the floor</h3>
+                <p class="body-md">
+                  Everyone knows AI is part of the room. We do not hide the orchestration behind
+                  smoke and mirrors; we show the discipline that makes it safe to rely on.
+                </p>
+              </article>
+
+              <article class="principle-card">
+                <h3 class="mono-sm text-primary">03 · Built for velocity, not resume-driven complexity</h3>
+                <p class="body-md">
+                  Timeless primitives and managed utilities first; custom complexity only where
+                  margin or capability genuinely demands it.
+                </p>
+              </article>
+
+              <article class="principle-card">
+                <h3 class="mono-sm text-primary">04 · Fixed outcomes, full client ownership</h3>
+                <p class="body-md">
+                  Clear scope before we start, clean handoff when we finish—reducing dependency on
+                  heroics and never creating lock-in.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. How It Works (3-Column Horizontal Step Progression) -->
+        <section id="how-it-works" class="section section-lowest" aria-labelledby="process-heading">
+          <div class="container">
+            <div class="section-head">
+              <span class="mono-xs text-primary">Process</span>
+              <h2 id="process-heading" class="headline-lg">How It Works</h2>
+            </div>
+
+            <div class="process-grid">
+              <div class="process-step process-step-first">
+                <h3 class="mono-sm text-primary">01 · 30-Minute Fit Call</h3>
+                <p class="body-md">
+                  Tell us what is slowing your team down or inflating your cloud bill. No hard pitch.
+                </p>
+              </div>
+
+              <div class="process-step">
+                <h3 class="mono-sm text-primary">02 · Scope &amp; Least-Privilege Access</h3>
+                <p class="body-md">
+                  We lock in a fixed-scope Statement of Work and set up least-privilege access.
+                </p>
+              </div>
+
+              <div class="process-step">
+                <h3 class="mono-sm text-primary">03 · Build &amp; Handoff</h3>
+                <p class="body-md">
+                  We execute the sprint with crisp async updates, then walk your team through every
+                  line of code.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. Closing Conversion Block -->
+        <section class="section section-surface section-close" aria-labelledby="close-heading">
+          <div class="container">
+            <div class="invitation-box">
+              <div class="invitation-copy">
+                <span class="mono-xs text-primary">Reach Out</span>
+                <h2 id="close-heading" class="display-md">Ready to clean up your cloud stack?</h2>
+                <p class="body-lg">
+                  Tell us what is slowing your team down or inflating your cloud bill. Book a
+                  30-minute conversation directly, or send a short note—direct principal reply
+                  within one business day.
+                </p>
+              </div>
+
+              <div class="invitation-actions">
+                <a
+                  href="https://calendly.com/joshua-agboola-ballroomindustries/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-lg"
+                >
+                  Let's connect
+                </a>
+                <a
+                  href="mailto:hello@ballroomindustries.ca?subject=Ballroom%20Industries%20%E2%80%94%20Inquiry"
+                  class="link-quiet"
+                >
+                  or email hello@ballroomindustries.ca
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- 7. Quiet Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span class="body-sm footer-brand">Ballroom Industries · ballroomindustries.ca</span>
+          <div class="footer-links">
+            <a href="mailto:hello@ballroomindustries.ca" class="footer-link-primary">hello@ballroomindustries.ca</a>
+            <a href="https://github.com/Ballroom-Industries/.github/blob/main/SECURITY.md">Security</a>
+            <a href="https://github.com/Ballroom-Industries">GitHub</a>
           </div>
         </div>
-      </section>
-
-      <section id="stance" aria-labelledby="stance-heading">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">02 · Stance</span>
-            <h2 id="stance-heading">How We Operate</h2>
-          </div>
-
-          <ul class="stance-grid">
-            <li>
-              <strong>Visibility on the floor.</strong> Explicit seams, auditable automation, and
-              clear ownership—so humans can step in at any bar.
-            </li>
-            <li>
-              <strong>Proof before packaging.</strong> Working presence, clear contracts, and
-              honest technical evidence over slideware.
-            </li>
-            <li>
-              <strong>Growth and value over footprint.</strong> Favor standardized, managed
-              utilities; introduce custom complexity only where margin or capability genuinely
-              demands it.
-            </li>
-            <li>
-              <strong>Leave the client stronger.</strong> Every audit, foundation, or retainer
-              reduces dependency on heroics—never creates lock-in.
-            </li>
-          </ul>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-links">
-          <a href="mailto:hello@ballroomindustries.ca">hello@ballroomindustries.ca</a>
-          <a href="https://github.com/Ballroom-Industries">github.com/Ballroom-Industries</a>
-          <a href="https://github.com/Ballroom-Industries/.github/blob/main/SECURITY.md">Security</a>
-        </div>
-        <p class="footer-note">Ballroom Industries · ballroomindustries.ca</p>
-      </div>
-    </footer>
+      </footer>
+    </div>
   </body>
 </html>
