@@ -442,6 +442,7 @@ p {
 }
 
 .cadence-card {
+  position: relative;
   background-color: var(--surface-low);
   border: 1px solid var(--outline-variant);
   border-radius: var(--radius-sm);
@@ -449,6 +450,106 @@ p {
   display: flex;
   flex-direction: column;
   gap: var(--gutter-lg);
+}
+
+.cadence-card::before,
+.cadence-card::after {
+  content: "";
+  position: absolute;
+  inline-size: 10px;
+  block-size: 10px;
+  pointer-events: none;
+}
+
+.cadence-card::before {
+  inset-block-start: -1px;
+  inset-inline-start: -1px;
+  border-block-start: 1px solid var(--primary);
+  border-inline-start: 1px solid var(--primary);
+}
+
+.cadence-card::after {
+  inset-block-end: -1px;
+  inset-inline-end: -1px;
+  border-block-end: 1px solid var(--primary);
+  border-inline-end: 1px solid var(--primary);
+}
+
+/* Seamless Ballroom × Industry Fusion Seam */
+.fusion-seam {
+  margin-block-start: clamp(2.5rem, 5vw, 4rem);
+  padding-block: 1.5rem;
+  border-block: 1px solid var(--outline-variant);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.fusion-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.fusion-side-right {
+  text-align: end;
+  align-items: flex-end;
+}
+
+.fusion-line {
+  font-family: var(--font-display);
+  font-size: clamp(1.125rem, 1rem + 0.35vw, 1.35rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--on-surface);
+}
+
+.fusion-axis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  align-self: stretch;
+}
+
+.fusion-rule {
+  flex: 1;
+  inline-size: 1px;
+  min-block-size: 1rem;
+  background-color: var(--outline-variant);
+}
+
+.fusion-node {
+  inline-size: 7px;
+  block-size: 7px;
+  border: 1px solid var(--primary);
+  background-color: var(--surface);
+  transform: rotate(45deg);
+}
+
+@media (max-width: 52rem) {
+  .fusion-seam {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .fusion-side-right {
+    text-align: start;
+    align-items: flex-start;
+  }
+
+  .fusion-axis {
+    flex-direction: row;
+    inline-size: 100%;
+  }
+
+  .fusion-rule {
+    inline-size: auto;
+    block-size: 1px;
+    min-block-size: 0;
+  }
 }
 
 .cadence-head {
