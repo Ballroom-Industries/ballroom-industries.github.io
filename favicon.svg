@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="6" fill="#0E1013"/>
-  <rect x="6" y="6" width="20" height="20" rx="2" stroke="#E5A93B" stroke-width="1.75"/>
-  <path d="M11 16H21M16 11V21" stroke="#EFECE6" stroke-width="1.75" stroke-linecap="square"/>
-  <circle cx="16" cy="16" r="2.25" fill="#E5A93B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="14" fill="#111317"/>
+  <!-- Architectural dance-floor / blueprint grid -->
+  <rect x="18" y="18" width="84" height="84" stroke="#E2E2E8" stroke-width="1" stroke-opacity="0.16"/>
+  <line x1="46" y1="18" x2="46" y2="102" stroke="#E2E2E8" stroke-width="0.9" stroke-opacity="0.12"/>
+  <line x1="74" y1="18" x2="74" y2="102" stroke="#E2E2E8" stroke-width="0.9" stroke-opacity="0.12"/>
+  <line x1="18" y1="46" x2="102" y2="46" stroke="#E2E2E8" stroke-width="0.9" stroke-opacity="0.12"/>
+  <line x1="18" y1="74" x2="102" y2="74" stroke="#E2E2E8" stroke-width="0.9" stroke-opacity="0.12"/>
+  <!-- Opposing industrial policy L-brackets -->
+  <path d="M18 56V18H56" stroke="#E2E2E8" stroke-width="4" stroke-linecap="square"/>
+  <path d="M102 64V102H64" stroke="#E2E2E8" stroke-width="4" stroke-linecap="square"/>
+  <!-- Monoline cursive Bi ribbon dancing across the grid -->
+  <path d="M35 86L46 32C59 28 69 33 68 43C67 52 56 56 45 58C60 58 71 64 69 75C67 86 53 89 41 86C55 80 72 74 82 56L78 83C78 87 83 88 89 82" stroke="#E5C384" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="40" r="3.8" fill="#E5C384"/>
 </svg>
